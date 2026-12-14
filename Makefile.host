@@ -1,0 +1,2 @@
+jellyfin360-host: source/*.c source/*.h
+	$(CC) -std=gnu99 -O1 -g -Wall -fsanitize=address,undefined source/main.c source/jellyfin.c source/net_posix.c source/platform_posix.c -o $@
